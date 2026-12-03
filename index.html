@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>鸟叫播放器</title>
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="鸟叫">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { height: 100%; }
+  body {
+    background: #ffffff;
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    display: flex; flex-direction: column; align-items: center;
+    user-select: none; -webkit-user-select: none;
+    touch-action: manipulation;
+  }
+  .spacer { flex: 1; }
+  .buttons { display: flex; gap: 44px; align-items: center; justify-content: center; }
+  .sound-btn {
+    position: relative;
+    width: 132px; height: 132px; border-radius: 50%;
+    border: none; cursor: pointer;
+    font-size: 26px; font-weight: 500; color: rgba(0,0,0,0.65);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+    transition: transform 0.12s ease-out, opacity 0.2s;
+  }
+  .sound-btn:active { transform: scale(0.93); }
+  .sound-btn:disabled { opacity: 0.4; cursor: default; }
+  .sound-btn.short { background: #FFD9D6; }
+  .sound-btn.long  { background: #FFE3C2; }
+  .sound-btn.playing::after {
+    content: ""; position: absolute; inset: 0; border-radius: 50%;
+    border: 3px solid currentColor; opacity: 0;
+    animation: pulse 1.1s ease-out infinite;
+  }
+  .sound-btn.short.playing::after { color: #FFB3AC; }
+  .sound-btn.long.playing::after  { color: #FFCE99; }
+  @keyframes pulse {
+    0%   { transform: scale(1);    opacity: 0.75; }
+    100% { transform: scale(1.22); opacity: 0; }
+  }
+  #status {
+    color: #888; font-size: 13px; padding: 0 16px 28px; text-align: center;
+    min-height: 18px;
+  }
+</style>
+</head>
+<body>
+  <div class="spacer"></div>
+  <div class="buttons">
+    <button id="btnShort" class="sound-btn short" disabled>短鸣</button>
+    <button id="btnLong" class="sound-btn long" disabled>长鸣</button>
+  </div>
+  <div class="spacer"></div>
+  <div id="status">加载中…</div>
+  <script src="app.js"></script>
+</body>
+</html>

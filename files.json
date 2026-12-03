@@ -1,0 +1,33 @@
+{
+ "short": [
+  "audio/short/short-001.mp3",
+  "audio/short/short-002.mp3",
+  "audio/short/short-003.mp3",
+  "audio/short/short-004.mp3",
+  "audio/short/short-005.mp3",
+  "audio/short/short-006.mp3",
+  "audio/short/short-007.mp3",
+  "audio/short/short-008.mp3",
+  "audio/short/short-009.mp3",
+  "audio/short/short-010.mp3",
+  "audio/short/short-011.mp3",
+  "audio/short/short-012.mp3",
+  "audio/short/short-013.mp3",
+  "audio/short/short-014.mp3",
+  "audio/short/short-015.mp3",
+  "audio/short/short-016.mp3"
+ ],
+ "long": [
+  "audio/long/long-001.mp3",
+  "audio/long/long-002.mp3",
+  "audio/long/long-003.mp3",
+  "audio/long/long-004.mp3",
+  "audio/long/long-005.mp3",
+  "audio/long/long-006.mp3",
+  "audio/long/long-007.mp3",
+  "audio/long/long-008.mp3",
+  "audio/long/long-009.mp3",
+  "audio/long/long-010.mp3",
+  "audio/long/long-011.mp3"
+ ]
+}
